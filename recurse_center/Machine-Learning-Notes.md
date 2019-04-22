@@ -14,8 +14,8 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
   - [speeding things up](#speeding-things-up)
   - [Single tree](#single-tree)
   - [Bagging](#bagging)
-- [L2 - Model Interpretation](#L2---model-interpretation)
-- [L3 - Feature Importance, Tree Interpreter](#L3---Feature-Importance,-Tree-Interpreter)
+- [L3 - Model Interpretation](#L3---Model-Interpretation)
+- [L4 - Feature Importance and the Tree Interpreter](#L4---Feature-Importance-and-the-Tree-Interpreter)
   - [one-hot encoding](#one-hot-encoding)
   - [Removing Redundant Features](#Removing-Redundant-Features)
   - [Partial dependence](#Partial-dependence)
@@ -253,7 +253,7 @@ It won't work perfectly under some circumstances. For instance:
   1. shuffle each column in the dataset
   2. see how much the score suffered
 
-## L4 - Feature Importance, Tree Interpreter
+## L4 - Feature Importance and the Tree Interpreter
 Here are some hyperparameters:
 - set_rf_samples
 - min_samples_leaf
@@ -278,7 +278,14 @@ For reatures that are important, how do they relate to the dependent variables?
 - Sometimes important features seems to depend on another feature that's not in the dataset. In this case, it's age
 
 ### Tree Interpreter
-A tree interpreter will help us explain why our model is making the predictions that it is.
+A tree interpreter will help us explain why our model is making the predictions that it is. You can use the treeinterpreter library like this:
+``` python
+prediction, bias, contributions = tree_interpreter.predict(model, single_row)
+```
+Where:
+  - `prediction` is what the `model` predicts for the `single_row`
+  - `bias` represents what the average prediction was for the entire dataset
+  - `contributions` is a list of all of the tree splits, and how each one affected the prediction
 
 ## Important commands
 ``` python
