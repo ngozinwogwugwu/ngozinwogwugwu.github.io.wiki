@@ -253,7 +253,7 @@ It won't work perfectly under some circumstances. For instance:
   1. shuffle each column in the dataset
   2. see how much the score suffered
 
-## L3 - Feature Importance, Tree Interpreter
+## L4 - Feature Importance, Tree Interpreter
 Here are some hyperparameters:
 - set_rf_samples
 - min_samples_leaf
@@ -273,7 +273,12 @@ for categorical features with relatively few categories. We can split them up in
 
 ### Partial dependence
 For reatures that are important, how do they relate to the dependent variables?
+- **PDP**: Partial Dependence Plot. Shows the marginal effect one or two features have on the predicted outcome of a machine learning model ([definition source](https://christophm.github.io/interpretable-ml-book/pdp.html))
 - sometimes, just looking at a univariate plot won't give you a clear relationship between the feature and the dependent variables. You can plot out prices in a way that's not affected by other variables using an *ICEplot* or a *PDP interaction plot*
+- Sometimes important features seems to depend on another feature that's not in the dataset. In this case, it's age
+
+### Tree Interpreter
+A tree interpreter will help us explain why our model is making the predictions that it is.
 
 ## Important commands
 ``` python
