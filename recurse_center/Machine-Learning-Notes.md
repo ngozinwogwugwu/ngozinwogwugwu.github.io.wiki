@@ -20,6 +20,7 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
   - [Removing Redundant Features](#Removing-Redundant-Features)
   - [Partial dependence](#Partial-dependence)
 - [Important Commands](#important-commands)
+- [Trying an unrelated dataset](#trying-an-unrelated-dataset)
 
 ## General Setup
 
@@ -335,7 +336,8 @@ os.makedirs('tmp', exist_ok=True)
 df_raw.to_feather('tmp/bulldozers-raw')
 
 ```
-
+## Trying an unrelated dataset
+I worked with other recursers to try these techniques on [another Kaggle competition](https://www.kaggle.com/c/house-prices-advanced-regression-techniques). Take a look at [our results so far](https://gist.github.com/ngozinwogwugwu/423e360ae5bdf7d204f16c0ec09c6e2f)
 
 
 
