@@ -11,6 +11,7 @@ If you want to get a good idea of what I've been learning recently, check out my
 ## Recurse Center Learning
 - [Machine Learning](Machine-Learning-Notes)
 - [RSA Intro](RSA-Introduction)
+- [Building Git Notes](Building-Git)
 
 ## Databases
 - [MongoDB Basics](MongoDB)
