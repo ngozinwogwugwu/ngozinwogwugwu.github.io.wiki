@@ -15,6 +15,7 @@ If you want to get a good idea of what I've been learning recently, check out my
 
 ## Databases
 - [MongoDB Basics](MongoDB)
+- [Chidb quickstart](https://github.com/ngozinwogwugwu/chidb_quickstart)
 
 ## General Reading:
 - [March Articles](March-Articles)
