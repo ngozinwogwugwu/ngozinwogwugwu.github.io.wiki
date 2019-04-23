@@ -287,6 +287,28 @@ Where:
   - `bias` represents what the average prediction was for the entire dataset
   - `contributions` is a list of all of the tree splits, and how each one affected the prediction
 
+## L5 - Extrapolation and RF from Scratch
+Machine learning is different from other models because of the emphasis on _generalization_. We care about _generalization accuracy/generalization error_, as opposed to other work, where we care about how well we map to the observations
+- **Generalization**: how well your model works with data that's not in your original dataset, or how you can use your model to extrapolate for more general data. It's the opposite of overfitting
+- "The most common way that people check for the ability to generalize is to create a random sample"
+- To review, we have a **training set** (to train your model), a **validation set** (To make sure that your model generalizes) and a **testing set** (to double check that your model generalizes)
+- One alternative to using a valitation set is to use the **OOB Score**. It's not as accurate as the validation score is, because you're using fewer trees per row to get the score
+- For validation sets, it's wrong to take datapoints randomly when the set depends on time. Create the validation set that's later in time
+
+### Cross Validation
+(from [GeeksforGeeks](https://www.geeksforgeeks.org/cross-validation-machine-learning/)): Cross-validation is a technique in which we train our model using the subset of the data-set and then evaluate using the complementary subset of the data-set.
+- benefit: you can use all of the data
+- downsides: It takes more time. Also, all of the sets are random data, not temporal data
+
+### More on Tree Interpretation
+- **Waterfall charts** can be a helpful way to visualize tree interpretations
+
+### Extrapolation
+If the validation set isn't picked at random, then you can build a model to determine whether something is in the validations set. This can be useful if there are some factors that are affected by time, and that you should weigh more/less heavily based on time
+
+### Writing Random Forest from scratch
+You need a forest, which is a set of decision trees
+
 ## Important commands
 ``` python
 # Get a dataframe from a csv
