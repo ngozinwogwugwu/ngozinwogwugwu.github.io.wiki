@@ -310,6 +310,29 @@ If the validation set isn't picked at random, then you can build a model to dete
 ### Writing Random Forest from scratch
 You need a forest, which is a set of decision trees
 
+
+## L6 - Data Products and Live Coding
+Examples of machine learning use cases
+- **Horizontal**: In business, horizontal means something that you do across different kinds of business. i.e. everything involving marketing.
+- **Vertical**: Something you do within a business or within a supply chain or a process.
+- **Objective**: The reason we would use ML as a tool
+- **Levers**: Something your org can do to drive objectives (deals, swag, marketing)
+- **Data**: information an org has to determine which levers to pull
+- **Models**: simulation models help us predict what will happen when we pull the levers
+- predictive model vs optimization models
+
+### Different random forest interpretation methods
+- **Confidence based on tree variance**: The variance of the predictions of the trees, how confident you are about the predictions
+- **feature importance**: If randomizing a feature messes up your model, it's probably more a more imporant feature
+- **partial dependence**: More than one feature determines your dependent variable
+
+### Tree Interpreter
+use this to determine what each feature does
+
+### Interaction Importance
+Interaction means appears on the same path through a tree. Indicates that the combination of features is important
+- **gradient boosting machine**
+
 ## Important commands
 ``` python
 # Get a dataframe from a csv
