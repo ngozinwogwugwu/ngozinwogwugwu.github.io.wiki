@@ -1,3 +1,22 @@
+Skip to content
+ 
+Search or jump to…
+
+Pull requests
+Issues
+Marketplace
+Explore
+ 
+@ngozinwogwugwu 
+1
+0 0 ngozinwogwugwu/ngozinwogwugwu.github.io
+ Code  Issues 0  Pull requests 0  Projects 0  Wiki  Security  Insights  Settings
+Editing Machine Learning Notes
+ 
+Machine Learning Notes
+ 
+    
+Edit mode:  
 # Notes: Introduction to Machine Learning
 I'm using my time at the RC to go through [the fastAI course in machine learning](http://course18.fast.ai/ml). Here are my notes
 
@@ -19,6 +38,9 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
   - [one-hot encoding](#one-hot-encoding)
   - [Removing Redundant Features](#Removing-Redundant-Features)
   - [Partial dependence](#Partial-dependence)
+- [L5 - Extrapolation and RF from Scratch](L5---Extrapolation-and-RF-from-Scratch)
+- [L6 - Data Products and Live Coding](L6---Data-Products-and-Live-Coding)
+- [L7 - RF from Scratch and Gradient Decent](L7---RF-from-Scratch-and-Gradient-Decent)
 - [Important Commands](#important-commands)
 - [Trying an unrelated dataset](#trying-an-unrelated-dataset)
 
@@ -385,7 +407,3 @@ df_raw.to_feather('tmp/bulldozers-raw')
 ```
 ## Trying an unrelated dataset
 I worked with other recursers to try these techniques on [another Kaggle competition](https://www.kaggle.com/c/house-prices-advanced-regression-techniques). Take a look at [our results so far](https://gist.github.com/ngozinwogwugwu/423e360ae5bdf7d204f16c0ec09c6e2f)
-
-
-
-
