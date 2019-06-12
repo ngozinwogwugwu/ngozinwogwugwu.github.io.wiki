@@ -1,22 +1,3 @@
-Skip to content
- 
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- 
-@ngozinwogwugwu 
-1
-0 0 ngozinwogwugwu/ngozinwogwugwu.github.io
- Code  Issues 0  Pull requests 0  Projects 0  Wiki  Security  Insights  Settings
-Editing Machine Learning Notes
- 
-Machine Learning Notes
- 
-    
-Edit mode:  
 # Notes: Introduction to Machine Learning
 I'm using my time at the RC to go through [the fastAI course in machine learning](http://course18.fast.ai/ml). Here are my notes
 
