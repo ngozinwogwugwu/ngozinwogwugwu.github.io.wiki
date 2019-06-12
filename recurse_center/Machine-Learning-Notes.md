@@ -333,6 +333,30 @@ use this to determine what each feature does
 Interaction means appears on the same path through a tree. Indicates that the combination of features is important
 - **gradient boosting machine**
 
+## L7 - RF from Scratch and Gradient Decent
+- historically, there hasn't been a lot of research into random forests. There's been a new wave of research recently
+- size of validation sets: If you can improve your model by 0.2%, that can be a lot if your error was small in the first place (if it's 1%, then 0.2% is a 20% overall increase, which can be a big deal). Also, if there are less than 23 items, then it gets unstable
+- Important expressions:
+```
+binomial distribution of n samples and probability p: n*p
+standard deviation: n*p*(1-p)
+validation set accuracy: standard deviation/sqrt(n)
+```
+you can use this to determine how big your validation set should be
+
+one-shot/zero-shot learning is good for face recognition. Less common classes might be replicated (or weighted) so that the model takes them into account
+- Random tree classifiers are almost identical or can be almost identical to the random tree regressors.
+- every split we make should reduce the standard deviation as much as possible
+
+
+
+
+
+
+
+
+
+
 ## Important commands
 ``` python
 # Get a dataframe from a csv
