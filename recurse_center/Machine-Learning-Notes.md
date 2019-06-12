@@ -19,9 +19,9 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
   - [one-hot encoding](#one-hot-encoding)
   - [Removing Redundant Features](#Removing-Redundant-Features)
   - [Partial dependence](#Partial-dependence)
-- [L5 - Extrapolation and RF from Scratch](L5---Extrapolation-and-RF-from-Scratch)
-- [L6 - Data Products and Live Coding](L6---Data-Products-and-Live-Coding)
-- [L7 - RF from Scratch and Gradient Decent](L7---RF-from-Scratch-and-Gradient-Decent)
+- [L5 - Extrapolation and RF from Scratch](#L5---Extrapolation-and-RF-from-Scratch)
+- [L6 - Data Products and Live Coding](#L6---Data-Products-and-Live-Coding)
+- [L7 - RF from Scratch and Gradient Decent](#L7---RF-from-Scratch-and-Gradient-Decent)
 - [Important Commands](#important-commands)
 - [Trying an unrelated dataset](#trying-an-unrelated-dataset)
 
