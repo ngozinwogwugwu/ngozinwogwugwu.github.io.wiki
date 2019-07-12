@@ -351,13 +351,32 @@ one-shot/zero-shot learning is good for face recognition. Less common classes mi
 - Random tree classifiers are almost identical or can be almost identical to the random tree regressors.
 - every split we make should reduce the standard deviation as much as possible
 
+- your validation set size should depend on how accurate you're planning on being
+- **Cython**: Python translated to C. You can write Python and it compiles and runs really fast
+- **Neural Nets**: Can extrapolate. "Neural networks are going to allow us to go beyond just the kind of nearest neighbors approach of random forests."
 
+## L8 - Gradient Descent and Logistic Regression
+- decision trees are limited in the complexity of their models
+- vector = 1D array = rank 1 tensor
+- matrix - 2D array = rank 2 tensor
+- axis/dimention 0
 
+- we need to normalize our data for deep learning. We also need to be able to reorder dimentions and slice into tensors
 
+- neural nets take vectors, do a matrix multiply of that vector and do a matrix multiply on the product. over and over until you get what you want
+- we _fit_ a neural net to data
 
+- **loss function**: what we use to score how goot the model is. We want it to be closer to zero
+- pytorch: like numpy, but it runs on the GPU instead of the CPU. 
+- argmax: returns the index of the max number
+- **logistic regression** - model, estimates _m_ and _b_ in _y = mx + b_
+  - w: weight
+  - b: bias
+- **universal approximation theorem**
+- we need to make sure that the weight matrix is the appropriate size. Otherwise, it'll cause a feedback loop for numbers that are a little bigger/smaller than we want
+- softmax: 
 
-
-
+## L9 - 
 
 
 ## Important commands
