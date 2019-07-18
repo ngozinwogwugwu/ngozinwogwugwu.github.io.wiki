@@ -38,6 +38,10 @@ Here's what I did to solve the [redundant connection solution](https://leetcode.
         graph[i] = new_value
 ```
 
+## Finding unique paths
+- [leetcode problem](https://leetcode.com/problems/unique-paths-iii/)
+- [my solution here](https://gist.github.com/ngozinwogwugwu/521c48d5deeb259083b076c04551df30)
+How do you find all unique paths from point A to point B in a grid? Try every path you can, count which paths actually make it. You need depth first search for this.
 
 ## Data structures worth knowing well
 [python collections](https://docs.python.org/2/library/collections.html) include the following:
