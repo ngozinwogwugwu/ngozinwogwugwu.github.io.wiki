@@ -8,6 +8,10 @@ If you want to get a good idea of what I've been learning recently, check out my
 - Chapter 5: [Replication](DDIA-Replication)
 - [Source](https://dataintensive.net/)
 
+## Fluent Python
+- Chapter 1: [Python Data Model](The-Python-Data-Model)
+- Chapter 2: [Arrays and Sequences](Arrays-and-Sequences)
+
 ## Recurse Center Learning
 - [Machine Learning](Machine-Learning-Notes)
 - [RSA Intro](RSA-Introduction)
@@ -16,11 +20,6 @@ If you want to get a good idea of what I've been learning recently, check out my
 ## Databases
 - [MongoDB Basics](MongoDB)
 - [Chidb quickstart](https://github.com/ngozinwogwugwu/chidb_quickstart)
-
-## General Reading:
-- [March Articles](March-Articles)
-- [April Articles](April-Articles)
-- [Bash Basics](Bash-Notes)
 
 ## Docker:
 - Source: [Docker - Get Started](https://docs.docker.com/get-started/)

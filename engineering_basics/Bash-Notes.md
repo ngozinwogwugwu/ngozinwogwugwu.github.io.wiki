@@ -1,6 +1,28 @@
 _Please note: Bash Notes is still in progress_
 ***
 
+### Leetcode problem: Valid Phone Numbers
+[original problem here](https://leetcode.com/problems/valid-phone-numbers/)
+
+given `file.txt`:
+```
+987-123-4567
+123 456 7890
+(123) 456-7890
+```
+output the phone numbers that are in the format (xxx) xxx-xxxx or xxx-xxx-xxxx
+
+first of all, here's how to use grep to get lines containing a substring:
+``` bash
+grep '987' file.txt
+```
+
+- The `-e` indicates that you want results to match a pattern
+- The `^` (anchor) indicates that you want the pattern at the start of the line 
+
+
+
+
 ### Source:
 [Bash Guide for Beginners](https://www.tldp.org/LDP/Bash-Beginners-Guide/Bash-Beginners-Guide.pdf)
 

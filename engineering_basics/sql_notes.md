@@ -26,7 +26,7 @@ SELECT COUNT(*) AS num_rows FROM customers
   from (select count(*) as total from customers) as counts, customers
 ```
 
-ascending order: we can order the table by the new value using the `ASC` keyword. Here's the final query
+ascending order: we can order the table by the new value using the `ASC` keyword. Here's the final query  
 ```sql
 SELECT
   (CASE
