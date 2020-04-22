@@ -8,6 +8,13 @@ If you want to get a good idea of what I've been learning recently, check out my
 - Chapter 5: [Replication](DDIA-Replication)
 - [Source](https://dataintensive.net/)
 
+## Algorithms Programming Exercises
+- [Percolation](https://github.com/ngozinwogwugwu/exercises/tree/master/data_structures_homeworks/percolation)
+- [Collinear Points](https://github.com/ngozinwogwugwu/exercises/tree/master/data_structures_homeworks/collinear_points)
+- [Queues](https://github.com/ngozinwogwugwu/exercises/tree/master/data_structures_homeworks/queues)
+- [Slider Puzzle](https://github.com/ngozinwogwugwu/exercises/tree/master/data_structures_homeworks/slider_puzzle)
+- [Kd-Trees](https://github.com/ngozinwogwugwu/exercises/tree/master/data_structures_homeworks/kd_trees)
+
 ## Fluent Python
 - Chapter 1: [Python Data Model](The-Python-Data-Model)
 - Chapter 2: [Arrays and Sequences](Arrays-and-Sequences)
